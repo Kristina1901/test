@@ -844,7 +844,7 @@
   height: 141px !important;
   cursor: pointer;
 }
-.backtests__item:nth-child(2n) {
+.swiper-slide-active {
   width: 327px !important;
   height: 171px !important;
 }
@@ -1010,7 +1010,6 @@
 }
 .video {
   width: 100%;
-  min-height: 436px;
   border-radius: 20px;
 }
 .videoSection {
@@ -1295,6 +1294,11 @@
     padding-right: 60px;
   }
 }
+@media screen and (min-width: 744px) {
+  .video {
+    min-height: 436px;
+  }
+}
 @media screen and (min-width: 1220px) {
   .hero {
     padding-top: 68px;
@@ -1416,6 +1420,9 @@
   }
   .advantages .main__link {
     display: block;
+  }
+  .step2 .main__link {
+    padding: 34px 92px;
   }
   .partners {
     padding-top: 106px;
@@ -1889,7 +1896,7 @@
     width: 694px !important;
     height: 363px !important;
   }
-  .backtests__item:nth-child(2n) {
+  .swiper-slide-active {
     width: 841px !important;
     height: 443px !important;
   }

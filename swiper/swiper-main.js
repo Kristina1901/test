@@ -6,8 +6,9 @@ var swiper = new Swiper(".mySwiper", {
     disableOnInteraction: false,
   },
   loop: true,
-  slidesPerView: 3,
+  slidesPerView: "auto",
   spaceBetween: 21,
+  centeredSlides: true,
   allowTouchMove: true,
   scrollbar: {
     el: ".swiper-scrollbar",
