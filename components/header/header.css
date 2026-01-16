@@ -1,0 +1,143 @@
+.burger {
+  width: 29px;
+  height: 29px;
+  background: transparent url("/img/burger.svg") center center no-repeat;
+  border: none;
+}
+.header {
+  background: #0c0b0e;
+}
+.header .container {
+  padding-top: 16px;
+  padding-left: 52px;
+  padding-right: 61px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__list-link {
+  color: #fff;
+  font-family: "Raleway";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.header-list {
+  flex-direction: column;
+  gap: 20px;
+  background: #171717;
+  padding: 10px;
+  border-radius: 5px;
+  min-width: 300px;
+  display: none;
+}
+.header-list.active {
+  display: flex;
+}
+.header__link-personal-account {
+  border-radius: 50px;
+  border: 1px solid #eafc52;
+  color: #eafc52;
+  font-family: "Raleway";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  padding-top: 10px;
+  padding-bottom: 13px;
+  padding-right: 46px;
+  padding-left: 46px;
+}
+.mobile__header {
+  position: relative;
+}
+.header-list {
+  position: absolute;
+  right: 0;
+  top: 36px;
+  z-index: 5;
+}
+.desktop__header {
+  display: none;
+}
+.header__list-link:hover,
+:active {
+  color: #eafc52;
+}
+.header__logo-link {
+  width: 48px;
+  height: 48px;
+  background: #eafc52;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header__logo-img {
+  width: 31px;
+  height: auto;
+}
+.step1-desktop__header {
+  display: none;
+}
+.step2 .step1-desktop__header {
+  display: none;
+}
+@media screen and (min-width: 1220px) {
+  .desktop__header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 66px;
+  }
+  .step1 .desktop__header {
+    display: none;
+  }
+  .mobile__header {
+    display: none;
+  }
+  .step1-desktop__header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 41px;
+  }
+  .header .container {
+    padding-right: 0;
+    padding-left: 0;
+    width: 1176px;
+    margin: 0 auto;
+  }
+  .step1 .desktop__header {
+    width: 1160px;
+  }
+  .header__list {
+    display: flex;
+    gap: 79px;
+    align-items: center;
+  }
+  .header__logo-link {
+    width: 92px;
+    height: 92px;
+  }
+  .header__logo-img {
+    width: 58px;
+  }
+  .step1 .header__logo-link {
+    width: 66px;
+    height: 66px;
+  }
+  .step1 .header__logo-img {
+    width: 58px;
+  }
+  .step1 .header-list {
+    min-width: fit-content;
+  }
+  .step1-desktop__header {
+    position: relative;
+  }
+  .header-list {
+    padding: 20px;
+  }
+}
